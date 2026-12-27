@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajay Reddy Aleti | DevOps Engineer</title>
+<meta name="description" content="Ajay Reddy Aleti is a DevOps Engineer building CI/CD pipelines, infrastructure as code and Kubernetes platforms on Azure and AWS, with data science training.">
+<meta property="og:title" content="Ajay Reddy Aleti | DevOps Engineer">
+<meta property="og:description" content="CI/CD pipelines, infrastructure as code and Kubernetes platforms on Azure and AWS.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#050508">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315151f'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='700' text-anchor='middle' fill='white'%3EAR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("live")</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<div id="gate">
+  <p>Ajay Reddy Aleti, DevOps Engineer</p>
+  <div><button type="button" id="enter-sound">Enter with sound</button><button type="button" id="enter-quiet">Enter in silence</button></div>
+  <p class="low">Headphones make it better. Scrolling works too.</p>
+</div>
+
+<header class="top">
+  <div class="who">
+    <a class="name" href="#home">Ajay Reddy Aleti</a>
+    <p id="title">DevOps Engineer</p>
+    <p class="links"><a href="https://www.linkedin.com/in/ajayaleti/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ajayreddya012@gmail.com">Email</a></p>
+    <p class="readout" aria-hidden="true"><span id="clock"></span><span id="deployed"></span></p>
+  </div>
+  <div class="right">
+    <nav aria-label="Stations">
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#ask">Ask</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button type="button" class="key" id="esc" aria-label="Back to the start">esc</button>
+  </div>
+</header>
+
+<main>
+<section class="station" id="home">
+  <div class="bio">
+    <h1>Hi there, I'm Ajay.</h1>
+    <p>DevOps Engineer at <a href="#experience">PayPal</a>.</p>
+    <p>I help software get from a developer's laptop to the cloud, safely and without the drama. I work with <a href="#skills">Azure and AWS</a>, and I have a soft spot for AI. Before PayPal, Raymond James Financial. Find me on <a href="https://www.linkedin.com/in/ajayaleti/" target="_blank" rel="noopener">LinkedIn</a> or <a href="#contact">say hello</a>.</p>
+  </div>
+  <img class="card" src="images/card.webp" width="320" height="400" alt="Ajay Reddy Aleti in an ivory suit">
+</section>
+
+<section class="station deck" id="experience" data-hint="Scroll to deploy the next one. Scroll back to roll back.">
+  <h2>Experience</h2>
+  <div class="items">
+    <article class="item">
+      <h3>PayPal</h3>
+      <p class="lead">DevOps Engineer</p>
+      <p>Moving application releases to Azure DevOps pipelines, building reusable Terraform modules, and running containerized services on AKS with Helm. Monitoring runs on Prometheus, Grafana, ELK and Azure Monitor.</p>
+      <p class="meta">October 2025 to present</p>
+    </article>
+    <article class="item">
+      <h3>Raymond James Financial</h3>
+      <p class="lead">AWS DevOps Engineer</p>
+      <p>Designed CI/CD pipelines in Jenkins, GitLab CI and AWS CodePipeline. Migrated legacy applications to Amazon EKS, managed infrastructure with Terraform and CloudFormation, and tightened IAM, secrets and audit alerting.</p>
+      <p class="meta">April 2024 to February 2025, St. Petersburg, Florida</p>
+    </article>
+    <article class="item">
+      <h3>Bajaj Allianz Life Insurance</h3>
+      <p class="lead">DevOps Engineer</p>
+      <p>Automated builds, testing and deployment with Jenkins and Azure DevOps. Provisioned highly available Azure infrastructure with Terraform and ran enterprise applications on AKS.</p>
+      <p class="meta">November 2021 to December 2022, Mumbai, India</p>
+    </article>
+    <article class="item">
+      <h3>Dr. Reddy's Laboratories</h3>
+      <p class="lead">Cloud Engineer</p>
+      <p>Built serverless applications on AWS Lambda and microservices with Spring Boot, Node.js and Docker. Managed MySQL, PostgreSQL and DynamoDB databases.</p>
+      <p class="meta">June 2020 to October 2021, Mumbai, India</p>
+    </article>
+  </div>
+</section>
+
+<section class="station deck" id="skills" data-hint="Scroll through the stack.">
+  <h2>Skills</h2>
+  <div class="items">
+    <article class="item">
+      <h3>Cloud</h3>
+      <p class="tools">AWS, Azure, Google Cloud</p>
+    </article>
+    <article class="item">
+      <h3>Containers</h3>
+      <p class="tools">Docker, Kubernetes (AKS and EKS), Helm</p>
+    </article>
+    <article class="item">
+      <h3>Infrastructure as code</h3>
+      <p class="tools">Terraform, CloudFormation, ARM templates, Ansible</p>
+    </article>
+    <article class="item">
+      <h3>CI/CD</h3>
+      <p class="tools">Azure DevOps, Jenkins, GitLab CI, AWS CodePipeline</p>
+    </article>
+    <article class="item">
+      <h3>Observability</h3>
+      <p class="tools">Prometheus, Grafana, ELK Stack, CloudWatch, Azure Monitor</p>
+    </article>
+    <article class="item">
+      <h3>Security</h3>
+      <p class="tools">IAM, VPC, security groups, SSL/TLS, Key Vault</p>
+    </article>
+    <article class="item">
+      <h3>Scripting</h3>
+      <p class="tools">Python, Bash, PowerShell, Groovy</p>
+    </article>
+    <article class="item">
+      <h3>Databases</h3>
+      <p class="tools">MySQL, PostgreSQL, DynamoDB, Redis</p>
+    </article>
+    <article class="item">
+      <h3>AI and data</h3>
+      <p class="tools">Python, R, data science, Hadoop, MapReduce</p>
+    </article>
+  </div>
+</section>
+
+<section class="station deck" id="education" data-hint="Scroll to see where I learned.">
+  <h2>Education</h2>
+  <div class="items">
+    <article class="item">
+      <h3>Indiana Wesleyan University</h3>
+      <p class="lead">Master of Science in Information Science</p>
+    </article>
+    <article class="item">
+      <h3 data-word="Gokaraju Rangaraju">Gokaraju Rangaraju Institute of Engineering and Technology</h3>
+      <p class="lead">Bachelor of Technology in Computer Science</p>
+      <p class="live-only">Gokaraju Rangaraju Institute of Engineering and Technology</p>
+    </article>
+    <article class="item">
+      <h3>Certified</h3>
+      <ul>
+        <li>AWS Certified Cloud Practitioner</li>
+        <li>Google Cloud certified</li>
+        <li>Data Science for Engineers, NPTEL</li>
+        <li>Java Full Stack, Teks Academy</li>
+        <li>Python, Udemy</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="station" id="ask" data-hint="Type a problem and press Enter.">
+  <h2 id="ask-title">What's broken?</h2>
+  <div class="below">
+    <form id="ask-form">
+      <label class="sr" for="problem">Describe your problem</label>
+      <input id="problem" type="text" autocomplete="off" maxlength="120" placeholder="Our releases are slow">
+    </form>
+    <p id="answer" aria-live="polite">Pick one, or type your own. I wrote these answers myself, so it's not a live AI.</p>
+    <div class="picks" id="picks"></div>
+  </div>
+</section>
+
+<section class="station" id="contact" data-hint="Hiring, building something, or just curious?">
+  <h2>Say hello.</h2>
+  <div class="below">
+    <p>I'd love to hear from you.</p>
+    <a class="mail" href="mailto:ajayreddya012@gmail.com">ajayreddya012@gmail.com</a>
+    <div class="actions"><button type="button" id="copy">Copy my email</button><a href="https://www.linkedin.com/in/ajayaleti/" target="_blank" rel="noopener">Find me on LinkedIn</a></div>
+  </div>
+</section>
+</main>
+
+<div id="track"></div>
+
+<footer class="bottom">
+  <div class="left"><button type="button" id="sound" aria-pressed="false"><svg viewBox="0 0 28 10" width="28" height="10" aria-hidden="true"><path d="M1 5h26"/></svg><span>sound off</span></button><button type="button" id="plain">plain page</button></div>
+  <p id="hint"></p>
+  <div class="tune"><button type="button" class="key" id="prev" aria-label="Previous station">&larr;</button><span>tune</span><button type="button" class="key" id="next" aria-label="Next station">&rarr;</button></div>
+</footer>
+<script src="script.js" onerror="document.documentElement.classList.remove('live')"></script>
+</body>
+</html>

@@ -320,9 +320,9 @@ if (!calm) setInterval(() => { if (live()) scramble($("title"), titles[++titleAt
 const replies = [
   [/hir|availab|contact|e-?mail|reach|talk|job|role/, "Say hello.", "Email me at ajayreddya012@gmail.com, or find me on LinkedIn. Both links are at the top of this page."],
   [/secur|secret|access|audit|permission|\biam\b|hack/, "Lock it down.", "At Raymond James Financial I tightened IAM, secrets and audit alerting. I also work with VPC, SSL/TLS and Key Vault."],
-  [/monitor|down|outage|alert|crash|production|watch|log/, "Watch it closely.", "At PayPal, monitoring runs on Prometheus, Grafana, ELK and Azure Monitor, so problems show up early."],
+  [/monitor|down|outage|alert|crash|production|watch|log/, "Watch it closely.", "At PayPal I set up monitoring and alerting with Prometheus, Grafana, Azure Monitor and ELK to catch problems early."],
   [/\bai\b|data|python|machine|\bml\b/, "Learn from it.", "I'm certified in Data Science for Engineers by NPTEL, and my data skills include Python, R, Hadoop and MapReduce."],
-  [/kube|container|docker|helm|scal/, "Contain it.", "I run containerized services on AKS with Helm at PayPal, and I moved legacy applications to Amazon EKS before that."],
+  [/kube|container|docker|helm|scal/, "Contain it.", "I ran containerized services on AKS with Helm at PayPal, and I moved legacy applications to Amazon EKS before that."],
   [/cloud|aws|azure|migrat|legacy|old|server|infra|terraform/, "Move it.", "At Raymond James Financial I migrated legacy applications to Amazon EKS, with the infrastructure written in Terraform and CloudFormation."],
   [/releas|deploy|pipeline|slow|ship|build|manual|test|ci\b/, "Automate it.", "I build CI/CD pipelines that build, test and deploy with Azure DevOps, Jenkins and GitLab CI."],
 ];
